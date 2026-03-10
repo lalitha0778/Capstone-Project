@@ -20,7 +20,7 @@ public class PurchasePage {
         driver.findElement(By.id("state")).sendKeys("Andhra Pradesh");
         driver.findElement(By.id("zipCode")).sendKeys("534102");
 
-        new Select(driver.findElement(By.id("cardType"))).selectByVisibleText("HDFC");
+        new Select(driver.findElement(By.id("cardType"))).selectByVisibleText("Visa");
 
         driver.findElement(By.id("creditCardNumber")).sendKeys("5527103263457789");
         driver.findElement(By.id("creditCardMonth")).clear();
